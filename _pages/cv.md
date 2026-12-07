@@ -25,6 +25,8 @@ Research interests
 
 Research experience
 ======
+* **TRIAGE — Native NVFP4 RL stabilization.** Co-first author on direction-aware policy updates for mitigating learner–sampler mismatch in dense and MoE language models. [Paper](https://arxiv.org/abs/2610.07043)
+* **miniTE — Low-precision RL systems.** Research on cross-engine numerical alignment, per-token NVFP4 scaling, and grouped GEMM performance on Blackwell GPUs. [Paper](https://arxiv.org/abs/2610.23928)
 * Ultra-Low-Bit LLM Pretraining in NVFP4 with System-Level Optimization, PolyU
   * Designed end-to-end ultra-low-bit NVFP4 LLM training pipelines with framework-level optimization on GB200/B300, covering pretraining, post-training and RL.
   * Developed system-algorithm co-design strategies for distributed training and investigated per-token scaling, block-level scaling and module-sensitive precision allocation.
@@ -61,12 +63,37 @@ Skills
 
 Publications
 ======
-* Zhen Li, et al. Quantization Meets Reasoning: Exploring and Mitigating Degradation of Low-Bit LLMs in Mathematical Reasoning. Under review.
-* Zhen Li, Yupeng Su, Songmiao Wang, et al. InfiJanice: Joint Analysis and In-situ Correction Engine for Quantization-Induced Math Degradation in Large Language Models. Under review.
-* Wenjun Wang, Shuo Cai, Congkai Xie, Mingfa Feng, Yiming Zhang, Zhen Li, et al. InfiR2: A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models. arXiv.
+(\* Equal contribution)
+
+* **[TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.07043)** · *2026 arXiv* \
+  **Zhen Li**\*, Shuai Zhang\*, Yanggan Gu, Yiming Zhang, Yang Yu, Mingfa Feng, Congkai Xie, Shuang Yu, Junjie Lai, Hongxia Yang \
+  [Code](https://github.com/InfiXAI/TRIAGE)
+
+* **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** · *2026 arXiv* \
+  **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
+  [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
+* **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** · *ICML 2026* \
+  Junyu Chen, Jungang Li, Jing Xiong, Wenjie Wang, Qingyao Yang, He Xiao, **Zhen Li**, Taiqiang Wu, Mengzhao Chen, Zhen Peng, Chaofan Tao, Long Shi, Hongxia Yang, Ngai Wong \
+  [Code](https://github.com/KingdalfGoodman/BPDQ)
+
+* **[PTQTP: Post-Training Quantization to Trit-Planes for Large Language Models](https://arxiv.org/abs/2509.16989)** · *2025 arXiv* \
+  He Xiao, Runming Yang, Qingyao Yang, Wendong Xu, **Zhen Li**, Yupeng Su, Zhengwu Liu, Hongxia Yang, Ngai Wong \
+  [Code](https://github.com/HeXiao-55/PTQTP)
+
+* **[Quantization Meets Reasoning: Exploring LLM Low-Bit Quantization Degradation for Mathematical Reasoning](https://arxiv.org/abs/2501.03035)** · *2025 arXiv* · arXiv:2501.03035 \
+  **Zhen Li**\*, Yupeng Su\*, Runming Yang, Congkai Xie, Zheng Wang, Zhongwei Xie, Ngai Wong, Hongxia Yang
+
+* **[Quantization Meets Reasoning: Exploring and Mitigating Degradation of Low-Bit LLMs in Mathematical Reasoning](https://arxiv.org/abs/2505.11574)** · *2025 arXiv* · arXiv:2505.11574 \
+  **Zhen Li**\*, Yupeng Su\*, Songmiao Wang, Runming Yang, Congkai Xie, Aofan Liu, Ming Li, Jiannong Cao, Yuan Xie, Ngai Wong, Hongxia Yang
+
+* Wenjun Wang, Shuo Cai, Congkai Xie, Mingfa Feng, Yiming Zhang, Zhen Li, et al. [InfiR2: A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models](https://arxiv.org/abs/2509.22536). 2025 arXiv.
 * Congkai Xie, Shuo Cai, Wenjun Wang, et al. InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning. arXiv.
 * Qi Zhou, Yiming Zhang, Yanggan Gu, et al. Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions. Nexus, 2025.
-* Zeyu Liu, Yuhang Liu, Guanghao Zhu, et al. Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models. Under review.
+
+* **[Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)** · *2025 arXiv* \
+  Zeyu Liu\*, Yuhang Liu\*, Guanghao Zhu, Congkai Xie, **Zhen Li**, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang
+
 * Aofan Liu, Yuguo Yin, Hongjian Xing, Zhen Li, Yiyan Qi. MD3R: Minimizing Data Distribution Discrepancies to Tackle Inconsistencies in Multilingual Query-Code Retrieval. ACL@KnowFM, 2025.
 
 Patents

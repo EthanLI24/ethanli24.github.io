@@ -10,33 +10,58 @@ redirect_from:
 ## About me
 - I am a second-year Ph.D. candidate in Artificial Intelligence at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/), fortunately supervised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/) at PolyU and <a href="https://pacman.cs.tsinghua.edu.cn/~cwg/" target="_blank">Prof. Wenguang Chen</a> at Tsinghua University.
 - Earlier, I received my Master’s degree in Artificial Intelligence from the [University of Science and Technology of China (USTC)](https://en.ustc.edu.cn/), supervised by [Prof. Yong Wang](https://en.auto.ustc.edu.cn/2021/0616/c26828a513186/page.htm).
-- My current research focuses on AI infrastructure and machine learning systems for efficient LLM training and inference, especially ultra-low-bit training, quantization, and reasoning-capable foundation models.
+- I work on systems for low-precision LLM training and reinforcement learning, with a focus on numerical alignment between learners and samplers and efficient native NVFP4 execution on Blackwell GPUs.
 
 **I am actively looking for academic collaboration. We are working with NVIDIA H- and B-series GPU platforms, including DGX Spark, B200/H200, GB200 and B300 systems. Feel free to contact me if you are interested in NVFP4/FP4/MXFP8 end-to-end training, low-bit RL, or efficient reasoning models.**
 
-<!-- ## Recent Updates
-- **2026**: Building end-to-end ultra-low-bit NVFP4/FP4 LLM training pipelines with system-level optimization on GB200/B300, covering pretraining, post-training and RL.
-- **2026**: Developing INT4 QAT-RL with real W4A16 rollout using SGLang and Marlin kernels to reduce train-inference mismatch for reasoning RL.
-- **2026 Spring**: Teaching Assistant for COMP6713 - Advanced Large Language Model and Beyond at PolyU.
-- **2025**: Received the PolyU Research Postgraduate Scholarship.
-- **2025**: Added new work on FP8 reasoning-model training, low-bit mathematical reasoning degradation, and model-fusion democratization of AI. -->
+## Recent Updates
+- **Oct 25, 2026** · Our technical report on stable and efficient native NVFP4 reinforcement learning appeared on LMSYS. [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+- **Oct 2026** · Our TRIAGE and miniTE preprints are available on arXiv. [TRIAGE](https://arxiv.org/abs/2610.07043) · [miniTE](https://arxiv.org/abs/2610.23928)
 
 ## Research Interests
-- AI Infrastructure: large-scale LLM training systems, distributed training, memory optimization, and system-algorithm co-design.
-- Efficient LLM Training and Inference: FP8/FP4/NVFP4 training, INT4 rollout, quantization-aware training, model compression, and inference acceleration.
-- Reasoning under Efficiency Constraints: preserving and improving mathematical and multimodal reasoning capabilities in low-bit LLMs.
+- **Low-precision LLM training** · FP4 and FP8 pretraining, mixed-precision recipes, and quantization-aware training.
+- **LLM reinforcement learning** · Learner–sampler alignment, optimization stability, and efficient low-precision rollouts.
+- **AI infrastructure** · GPU kernels, distributed training, and performance profiling.
 
 ## Research Highlights
+- **TRIAGE — Direction-aware stabilization for native NVFP4 RL** \
+  TRIAGE identifies response segments where policy updates can amplify learner–sampler mismatch and adjusts those updates while preserving native NVFP4 W4A4 forward execution on both engines. In the reported 8×B300 experiment at global batch size 512, NVFP4 with TRIAGE achieved **2.30× rollout throughput** and a **1.30× end-to-end RL iteration speedup** over BF16. \
+  [Paper](https://arxiv.org/html/2610.07043v2) · [Code](https://github.com/InfiXAI/TRIAGE)
+
+- **miniTE — Numerical alignment and efficient execution for native NVFP4 RL** \
+  miniTE provides tools for diagnosing cross-engine numerical differences, along with per-token quantization and native W4A4 grouped GEMM. On Qwen3-30B-A3B with 8×B300 GPUs and BF16 backward, the two miniTE configurations achieved **1.33–1.37× BF16 throughput for complete learner updates** in repeated fixed-text benchmarks. \
+  [Paper](https://arxiv.org/abs/2610.23928) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
 - **Ultra-Low-Bit LLM Pretraining in NVFP4 with System-Level Optimization**: Designed end-to-end NVFP4 training pipelines with framework-level optimization, investigated per-token scaling, block-level scaling and module-sensitive precision allocation, and explored scalable low-bit training on large GPU clusters.
 - **End-to-End FP8 Training for Reasoning-Capable LLMs at Scale**: Developed FP8 training recipes covering continual pretraining, supervised fine-tuning, evaluation and deployment-oriented precision consistency, with hybrid-granularity FP8 quantization and BF16-level reasoning performance.
 - **INT4 RL with Real W4A16 Rollout for Train-Inference Alignment**: Built an INT4 QAT-RL pipeline that combines training-side fake quantization with serving-side real W4A16 rollout, improving rollout throughput on Qwen3-30B-A3B while keeping reasoning performance stable.
 
 
 ## Publications and Manuscripts
-(*Equal contribution)
+(\* Equal contribution)
+
+- **[TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.07043)** \
+  **_2026 arXiv_** \
+  **Zhen Li**\*, Shuai Zhang\*, Yanggan Gu, Yiming Zhang, Yang Yu, Mingfa Feng, Congkai Xie, Shuang Yu, Junjie Lai, Hongxia Yang \
+  [Code](https://github.com/InfiXAI/TRIAGE)
+
+- **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** \
+  **_2026 arXiv_** \
+  **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
+  [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
+- **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** \
+  **_ICML 2026_** \
+  Junyu Chen, Jungang Li, Jing Xiong, Wenjie Wang, Qingyao Yang, He Xiao, **Zhen Li**, Taiqiang Wu, Mengzhao Chen, Zhen Peng, Chaofan Tao, Long Shi, Hongxia Yang, Ngai Wong \
+  [Code](https://github.com/KingdalfGoodman/BPDQ)
+
+- **[PTQTP: Post-Training Quantization to Trit-Planes for Large Language Models](https://arxiv.org/abs/2509.16989)** \
+  **_2025 arXiv_** \
+  He Xiao, Runming Yang, Qingyao Yang, Wendong Xu, **Zhen Li**, Yupeng Su, Zhengwu Liu, Hongxia Yang, Ngai Wong \
+  [Code](https://github.com/HeXiao-55/PTQTP)
 
 - **[InfiR2: A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models](https://arxiv.org/abs/2509.22536)** \
-  **_2025 Under Review_** \
+  **_2025 arXiv_** \
   Authors: _Wenjun Wang, Shuo Cai, Congkai Xie, Mingfa Feng, Yiming Zhang, **Zhen Li**, Kejing Yang, Ming Li, Jiannong Cao, Yuan Xie, Hongxia Yang✉_
 
 - **[Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions](https://www.cell.com/nexus/fulltext/S2950-1601(25)00049-X)** \
@@ -44,21 +69,21 @@ redirect_from:
   Authors: _Qi Zhou, Yiming Zhang, Yanggan Gu, Yuanyi Wang, Zhijie Sang, Zhaoyi Yan, **Zhen Li**, Shengyu Zhang, Fei Wu, Hongxia Yang✉_
 
 
-- **[InfiJanice: Joint Analysis and In-situ Correction Engine for Quantization-Induced Math Degradation in Large Language Models](https://arxiv.org/abs/2505.11574)** \
-  **_2025 Under Review_** \
+- **[Quantization Meets Reasoning: Exploring and Mitigating Degradation of Low-Bit LLMs in Mathematical Reasoning](https://arxiv.org/abs/2505.11574)** \
+  **_2025 arXiv_** · arXiv:2505.11574 \
   Authors: _**Zhen Li***, Yupeng Su*, Songmiao Wang, Runming Yang, Congkai Xie, Aofan Liu, Ming Li, Jiannong Cao, Yuan Xie, Ngai Wong✉, Hongxia Yang✉_
 
 
 - **[Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)** \
-  **_2025 Under Review_** \
+  **_2025 arXiv_** \
   Authors: _Zeyu Liu*, Yuhang Liu*, Guanghao Zhu, Congkai Xie, **Zhen Li**, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang✉_
 
 - **[MD3R: Minimizing Data Distribution Discrepancies to Tackle Inconsistencies in Multilingual Query-Code Retrieval](https://openreview.net/forum?id=xdVLvWZcUe)** \
   **_2025 ACL@KnowFM_** \
   Authors: _Aofan Liu, Yuguo Yin, Hongjian Xing, **Zhen Li**, Yiyan Qi✉_
 
-- **[Quantization meets reasoning: Exploring llm low-bit quantization degradation for mathematical reasoning](https://arxiv.org/abs/2501.03035)** \
-  **_2025 arXiv_** \
+- **[Quantization Meets Reasoning: Exploring LLM Low-Bit Quantization Degradation for Mathematical Reasoning](https://arxiv.org/abs/2501.03035)** \
+  **_2025 arXiv_** · arXiv:2501.03035 \
   Authors: _**Zhen Li***, Yupeng Su*, Runming Yang, Congkai Xie, Zheng Wang, Zhongwei Xie, Ngai Wong✉, Hongxia Yang✉_
 
 - **[InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning.](https://arxiv.org/abs/2502.11573)** \
@@ -83,6 +108,9 @@ redirect_from:
 - **Research Intern** @[**iFlytek** Technology Research Institute](https://www.iflytek.com/en/) · 2022.03 - 2022.06
 
 ## Project Experiences
+- **TRIAGE** · A Slime policy-loss extension for stabilizing native NVFP4 reinforcement learning. [GitHub](https://github.com/InfiXAI/TRIAGE)
+- **miniTE** · A framework for cross-engine numerical diagnostics and efficient native NVFP4 operators. [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
 <a href="https://github.com/intelligent-machine-learning/atorch" target="_blank">
   <img src="https://img.shields.io/github/stars/intelligent-machine-learning/atorch?style=social" alt="ATorch GitHub stars" style="vertical-align: middle;"/>
 </a> <span style="font-weight:bold; font-size:1.1em;">ATorch</span>: Make large model training more efficient and reproducible for everyone
