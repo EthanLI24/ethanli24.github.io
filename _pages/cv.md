@@ -71,7 +71,7 @@ Publications
 
 * **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** · *2026 arXiv* \
   **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
-  [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+  [Code](https://github.com/InfiXAI/miniTE) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
 
 * **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** · *ICML 2026* \
   Junyu Chen, Jungang Li, Jing Xiong, Wenjie Wang, Qingyao Yang, He Xiao, **Zhen Li**, Taiqiang Wu, Mengzhao Chen, Zhen Peng, Chaofan Tao, Long Shi, Hongxia Yang, Ngai Wong \

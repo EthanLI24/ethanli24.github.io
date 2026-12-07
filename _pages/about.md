@@ -30,7 +30,7 @@ redirect_from:
 
 - **miniTE — Numerical alignment and efficient execution for native NVFP4 RL** \
   miniTE provides tools for diagnosing cross-engine numerical differences, along with per-token quantization and native W4A4 grouped GEMM. On Qwen3-30B-A3B with 8×B300 GPUs and BF16 backward, the two miniTE configurations achieved **1.33–1.37× BF16 throughput for complete learner updates** in repeated fixed-text benchmarks. \
-  [Paper](https://arxiv.org/abs/2610.23928) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+  [Paper](https://arxiv.org/abs/2610.23928) · [Code](https://github.com/InfiXAI/miniTE) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
 
 - **Ultra-Low-Bit LLM Pretraining in NVFP4 with System-Level Optimization**: Designed end-to-end NVFP4 training pipelines with framework-level optimization, investigated per-token scaling, block-level scaling and module-sensitive precision allocation, and explored scalable low-bit training on large GPU clusters.
 - **End-to-End FP8 Training for Reasoning-Capable LLMs at Scale**: Developed FP8 training recipes covering continual pretraining, supervised fine-tuning, evaluation and deployment-oriented precision consistency, with hybrid-granularity FP8 quantization and BF16-level reasoning performance.
@@ -48,7 +48,7 @@ redirect_from:
 - **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** \
   **_2026 arXiv_** \
   **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
-  [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+  [Code](https://github.com/InfiXAI/miniTE) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
 
 - **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** \
   **_ICML 2026_** \
@@ -108,8 +108,13 @@ redirect_from:
 - **Research Intern** @[**iFlytek** Technology Research Institute](https://www.iflytek.com/en/) · 2022.03 - 2022.06
 
 ## Project Experiences
-- **TRIAGE** · A Slime policy-loss extension for stabilizing native NVFP4 reinforcement learning. [GitHub](https://github.com/InfiXAI/TRIAGE)
-- **miniTE** · A framework for cross-engine numerical diagnostics and efficient native NVFP4 operators. [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+<a href="https://github.com/InfiXAI/TRIAGE" target="_blank">
+  <img src="https://img.shields.io/github/stars/InfiXAI/TRIAGE?style=social" alt="TRIAGE GitHub stars" style="vertical-align: middle;"/>
+</a> <span style="font-weight:bold; font-size:1.1em;">TRIAGE</span>: A Slime policy-loss extension for stabilizing native NVFP4 reinforcement learning.
+
+<a href="https://github.com/InfiXAI/miniTE" target="_blank">
+  <img src="https://img.shields.io/github/stars/InfiXAI/miniTE?style=social" alt="miniTE GitHub stars" style="vertical-align: middle;"/>
+</a> <span style="font-weight:bold; font-size:1.1em;">miniTE</span>: A framework for cross-engine numerical diagnostics and efficient native NVFP4 operators.
 
 <a href="https://github.com/intelligent-machine-learning/atorch" target="_blank">
   <img src="https://img.shields.io/github/stars/intelligent-machine-learning/atorch?style=social" alt="ATorch GitHub stars" style="vertical-align: middle;"/>
