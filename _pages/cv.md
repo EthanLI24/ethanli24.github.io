@@ -39,6 +39,7 @@ Research experience
 
 Work experience
 ======
+* Jan. 2027 onward · Applied Scientist Intern, Amazon Web Service (AWS) AGI
 * Nov. 2024 - Present: Research Intern / Member of Technical Staff (Intern), InfiX.ai, HKSAR
   * Built LLM pretraining infrastructure deployed on a 2K+ GPU H800 cluster with correctness validation and training-pipeline integration.
   * Led research on ultra-low-bit LLM training and distributed optimization on GB200 GPUs.
@@ -65,13 +66,17 @@ Publications
 ======
 (\* Equal contribution)
 
-* **[TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.07043)** · *2026 arXiv* \
+* **[TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.07043)** · *ICLR 2027* \
   **Zhen Li**\*, Shuai Zhang\*, Yanggan Gu, Yiming Zhang, Yang Yu, Mingfa Feng, Congkai Xie, Shuang Yu, Junjie Lai, Hongxia Yang \
   [Code](https://github.com/InfiXAI/TRIAGE)
 
-* **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** · *2026 arXiv* \
+* **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** · *ICLR 2027* \
   **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
   [Code](https://github.com/InfiXAI/miniTE) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
+* **[SMAT: Simple and Efficient Merge-Aware Training](https://arxiv.org/html/2609.33437v1)** · *ICLR 2027* \
+  Yanggan Gu\*, Yuanyi Wang\*, **Zhen Li**, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang \
+  [Code](https://github.com/egangu/smat)
 
 * **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** · *ICML 2026* \
   Junyu Chen, Jungang Li, Jing Xiong, Wenjie Wang, Qingyao Yang, He Xiao, **Zhen Li**, Taiqiang Wu, Mengzhao Chen, Zhen Peng, Chaofan Tao, Long Shi, Hongxia Yang, Ngai Wong \
@@ -81,18 +86,12 @@ Publications
   He Xiao, Runming Yang, Qingyao Yang, Wendong Xu, **Zhen Li**, Yupeng Su, Zhengwu Liu, Hongxia Yang, Ngai Wong \
   [Code](https://github.com/HeXiao-55/PTQTP)
 
-* **[Quantization Meets Reasoning: Exploring LLM Low-Bit Quantization Degradation for Mathematical Reasoning](https://arxiv.org/abs/2501.03035)** · *2025 arXiv* · arXiv:2501.03035 \
-  **Zhen Li**\*, Yupeng Su\*, Runming Yang, Congkai Xie, Zheng Wang, Zhongwei Xie, Ngai Wong, Hongxia Yang
-
 * **[Quantization Meets Reasoning: Exploring and Mitigating Degradation of Low-Bit LLMs in Mathematical Reasoning](https://arxiv.org/abs/2505.11574)** · *2025 arXiv* · arXiv:2505.11574 \
   **Zhen Li**\*, Yupeng Su\*, Songmiao Wang, Runming Yang, Congkai Xie, Aofan Liu, Ming Li, Jiannong Cao, Yuan Xie, Ngai Wong, Hongxia Yang
 
 * Wenjun Wang, Shuo Cai, Congkai Xie, Mingfa Feng, Yiming Zhang, Zhen Li, et al. [InfiR2: A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models](https://arxiv.org/abs/2509.22536). 2025 arXiv.
 * Congkai Xie, Shuo Cai, Wenjun Wang, et al. InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning. arXiv.
 * Qi Zhou, Yiming Zhang, Yanggan Gu, et al. Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions. Nexus, 2025.
-
-* **[Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)** · *2025 arXiv* \
-  Zeyu Liu\*, Yuhang Liu\*, Guanghao Zhu, Congkai Xie, **Zhen Li**, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang
 
 * Aofan Liu, Yuguo Yin, Hongjian Xing, Zhen Li, Yiyan Qi. MD3R: Minimizing Data Distribution Discrepancies to Tackle Inconsistencies in Multilingual Query-Code Retrieval. ACL@KnowFM, 2025.
 

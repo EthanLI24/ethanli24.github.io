@@ -15,6 +15,7 @@ redirect_from:
 **I am actively looking for academic collaboration. We are working with NVIDIA H- and B-series GPU platforms, including DGX Spark, B200/H200, GB200 and B300 systems. Feel free to contact me if you are interested in NVFP4/FP4/MXFP8 end-to-end training, low-bit RL, or efficient reasoning models.**
 
 ## Recent Updates
+- **Dec 2026** · Three of our papers ([TRIAGE](https://arxiv.org/abs/2610.07043), [miniTE](https://arxiv.org/abs/2610.23928), and [SMAT](https://arxiv.org/html/2609.33437v1)) were accepted to **ICLR 2027**. See you in San Francisco!
 - **Oct 25, 2026** · Our technical report on stable and efficient native NVFP4 reinforcement learning appeared on LMSYS. [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
 - **Oct 2026** · Our TRIAGE and miniTE preprints are available on arXiv. [TRIAGE](https://arxiv.org/abs/2610.07043) · [miniTE](https://arxiv.org/abs/2610.23928)
 
@@ -41,14 +42,19 @@ redirect_from:
 (\* Equal contribution)
 
 - **[TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.07043)** \
-  **_2026 arXiv_** \
+  **_ICLR 2027_** \
   **Zhen Li**\*, Shuai Zhang\*, Yanggan Gu, Yiming Zhang, Yang Yu, Mingfa Feng, Congkai Xie, Shuang Yu, Junjie Lai, Hongxia Yang \
   [Code](https://github.com/InfiXAI/TRIAGE)
 
 - **[miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning](https://arxiv.org/abs/2610.23928)** \
-  **_2026 arXiv_** \
+  **_ICLR 2027_** \
   **Zhen Li**, Mingfa Feng, Yiming Zhang, Yang Yu, Changhai Zhou, Pengxiang Li, Dongkuan Wu, Congkai Xie, Hongxia Yang \
   [Code](https://github.com/InfiXAI/miniTE) · [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
+
+- **[SMAT: Simple and Efficient Merge-Aware Training](https://arxiv.org/html/2609.33437v1)** \
+  **_ICLR 2027_** \
+  Yanggan Gu\*, Yuanyi Wang\*, **Zhen Li**, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang \
+  [Code](https://github.com/egangu/smat)
 
 - **[BPDQ: Bit-Plane Decomposition Quantization on a Variable Grid for Large Language Models](https://proceedings.mlr.press/v306/chen26bt.html)** \
   **_ICML 2026_** \
@@ -74,17 +80,9 @@ redirect_from:
   Authors: _**Zhen Li***, Yupeng Su*, Songmiao Wang, Runming Yang, Congkai Xie, Aofan Liu, Ming Li, Jiannong Cao, Yuan Xie, Ngai Wong✉, Hongxia Yang✉_
 
 
-- **[Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models](https://arxiv.org/abs/2505.23091)** \
-  **_2025 arXiv_** \
-  Authors: _Zeyu Liu*, Yuhang Liu*, Guanghao Zhu, Congkai Xie, **Zhen Li**, Jianbo Yuan, Xinyao Wang, Qing Li, Shing-Chi Cheung, Shengyu Zhang, Fei Wu, Hongxia Yang✉_
-
 - **[MD3R: Minimizing Data Distribution Discrepancies to Tackle Inconsistencies in Multilingual Query-Code Retrieval](https://openreview.net/forum?id=xdVLvWZcUe)** \
   **_2025 ACL@KnowFM_** \
   Authors: _Aofan Liu, Yuguo Yin, Hongjian Xing, **Zhen Li**, Yiyan Qi✉_
-
-- **[Quantization Meets Reasoning: Exploring LLM Low-Bit Quantization Degradation for Mathematical Reasoning](https://arxiv.org/abs/2501.03035)** \
-  **_2025 arXiv_** · arXiv:2501.03035 \
-  Authors: _**Zhen Li***, Yupeng Su*, Runming Yang, Congkai Xie, Zheng Wang, Zhongwei Xie, Ngai Wong✉, Hongxia Yang✉_
 
 - **[InfiR: Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning.](https://arxiv.org/abs/2502.11573)** \
   **_2025 arXiv_** \
@@ -101,6 +99,7 @@ redirect_from:
 
 
 ## Industrial Experiences
+- **Applied Scientist Intern** @[**Amazon Web Service (AWS) AGI**](https://aws.amazon.com/) · 2027.01 onward
 - **Research Intern / Member of Technical Staff (Intern)** @[**InfiX.ai**](https://infix-ai.com/) · 2024.11 - Present
 - **Algorithm Engineer** @[**Tencent** Interactive Entertainment Group (IEG)](https://www.tencent.com/en-us/about.html) · 2024.07 - 2024.11
 - **AI Infra Engineer (Intern)** @[**Ant Group** NextEVO Research Center](https://www.antgroup.com/en) · 2023.06 - 2024.04
