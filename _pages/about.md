@@ -15,6 +15,7 @@ redirect_from:
 **I am actively looking for academic collaboration. We are working with NVIDIA H- and B-series GPU platforms, including DGX Spark, B200/H200, GB200 and B300 systems. Feel free to contact me if you are interested in NVFP4/FP4/MXFP8 end-to-end training, low-bit RL, or efficient reasoning models.**
 
 ## Recent Updates
+- **Dec 2026** · I recently moved to the San Francisco Bay Area, California. If you’re nearby, feel free to reach out for a coffee chat or a hike!
 - **Dec 2026** · Three of our papers ([TRIAGE](https://arxiv.org/abs/2610.07043), [miniTE](https://arxiv.org/abs/2610.23928), and [SMAT](https://arxiv.org/html/2609.33437v1)) were accepted to **ICLR 2027**. See you in San Francisco!
 - **Oct 25, 2026** · Our technical report on stable and efficient native NVFP4 reinforcement learning appeared on LMSYS. [Technical report](https://www.lmsys.org/blog/2026-10-25-minite/)
 - **Oct 2026** · Our TRIAGE and miniTE preprints are available on arXiv. [TRIAGE](https://arxiv.org/abs/2610.07043) · [miniTE](https://arxiv.org/abs/2610.23928)
